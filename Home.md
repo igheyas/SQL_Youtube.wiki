@@ -9,7 +9,7 @@ Once all these things installed--we will start to write small sql queries.create
 
 In this video I will talk about Database--
 
-<img width="1880" height="1002" alt="image" src="https://github.com/user-attachments/assets/ba95c078-9e9e-4064-9fb8-14bf82ad5c8d" />
+<img width="1706" height="832" alt="image" src="https://github.com/user-attachments/assets/461f2e7b-6544-40b7-8568-ec2fc86ec864" />
 
 I will talk about what databases in general, why we use it, types of databases. It should give you an introduction of database in general.
 
