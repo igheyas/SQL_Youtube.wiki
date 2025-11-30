@@ -13,4 +13,16 @@ In this video I will talk about Database--
 
 I will talk about what databases in general, why we use it, types of databases. It should give you an introduction of database in general.
 
-Time: 3:15
+Database is a collection of related information that you can store in different ways
+
+<img width="2054" height="1190" alt="image" src="https://github.com/user-attachments/assets/a88f6735-69f5-42ac-a86e-bda9e83de7b4" />
+
+amazon.com and shopping lists both are databases. Now let's see how they differ.
+So database can be stored in computer or on paper. However for complicated databases---it must be computer.
+
+Now we will talk about how can we store databases on computer.
+
+<img width="2132" height="1084" alt="image" src="https://github.com/user-attachments/assets/62ea20f2-a014-4d8d-9951-3abb5c6647a4" />
+
+A database could be as simple like a textfile or it could be a microsoft excel file. However, database often stores a lot of information. Hence often people uses a special software to create and maintain a database--this is called a database management system.
+Time: 10:04
