@@ -25,4 +25,9 @@ Now we will talk about how can we store databases on computer.
 <img width="2132" height="1084" alt="image" src="https://github.com/user-attachments/assets/62ea20f2-a014-4d8d-9951-3abb5c6647a4" />
 
 A database could be as simple like a textfile or it could be a microsoft excel file. However, database often stores a lot of information. Hence often people uses a special software to create and maintain a database--this is called a database management system.
-Time: 10:04
+
+You can write a program that interacts with the database management system.
+
+<img width="1932" height="1074" alt="image" src="https://github.com/user-attachments/assets/8fa6cf63-8007-4195-9330-0aa3919bba57" />
+
+Time: 11:15
