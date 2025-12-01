@@ -30,4 +30,11 @@ You can write a program that interacts with the database management system.
 
 <img width="1932" height="1074" alt="image" src="https://github.com/user-attachments/assets/8fa6cf63-8007-4195-9330-0aa3919bba57" />
 
-Time: 11:15
+Here is a diagram where amazon.com is interacting with the DBMS. DBMS is not database, it is software managing the creation, maintenance, reading, storing and deletion of databases. 
+
+Now let's talk about CRUD
+
+<img width="1670" height="836" alt="image" src="https://github.com/user-attachments/assets/e7cfe5b9-baaf-468f-9a8a-29560286939b" />
+
+
+Time: 12:22
