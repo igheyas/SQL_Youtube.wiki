@@ -36,5 +36,8 @@ Now let's talk about CRUD
 
 <img width="1670" height="836" alt="image" src="https://github.com/user-attachments/assets/e7cfe5b9-baaf-468f-9a8a-29560286939b" />
 
+CRUD--describe four operations we will focus: 1) create, 2)Read/Retrieve, 3)Update and 4) delete--these are the four core operations we expect DBMS perform for us.
 
-Time: 12:22
+<img width="1918" height="1050" alt="image" src="https://github.com/user-attachments/assets/3832b90e-f88e-415b-9473-cd25ee1db4d1" />
+
+Time: 13:11
